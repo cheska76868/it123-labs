@@ -51,6 +51,7 @@ Part 1 – Windows Server VM
 Part 2 – Ubuntu Server VM
 
 2.1 VM Creation
+
 | VM Name | Ubuntu_Server |
 
 | Type | Linux |
