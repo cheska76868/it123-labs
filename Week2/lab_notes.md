@@ -3,15 +3,25 @@ Week 2 Lab Notes – Windows & Ubuntu Server VM Installation
 Part 1 – Windows Server VM
 
 1.1 VM Creation
+
 | VM Name | Windows_Server |
+
 | Type | Microsoft Windows |
+
 | Version | Windows Server 2022 (64-bit) |
+
 | Edition | Standard Evaluation (Desktop Experience) |
+
 | RAM | 4096 MB |
+
 | CPU Cores | 2 |
+
 | Disk Type | VDI, Dynamically Allocated |
+
 | Disk Size | 50 GB |
+
 | Network Adapter | NAT |
+
 
 1.2 Installation Steps
 1. Booted the VM from the attached Windows Server 2022 ISO.
@@ -42,14 +52,23 @@ Part 2 – Ubuntu Server VM
 
 2.1 VM Creation
 | VM Name | Ubuntu_Server |
+
 | Type | Linux |
+
 | Version | Ubuntu (64-bit) |
+
 | RAM | 2048 MB |
+
 | CPU Cores | 2 |
+
 | Disk Type | VDI, Dynamically Allocated |
+
 | Disk Size | 30 GB |
+
 | ISO Used | ubuntu-22.04-live-server-amd64.iso |
+
 | Network Adapter | NAT |
+
 
 2.2 Installation Steps
 1. Language selection screen — chose "English" from the list of installer languages.
